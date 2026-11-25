@@ -1,95 +1,212 @@
-# Quiz Builder — React + Vite Conversion
+# 🎯 Quiz Builder – Create. Play. Analyze.
 
-A working React + Vite conversion of the original HTML/CSS/JavaScript Quiz
-Builder, built for faculty review. The original dark navy neon design, all
-four mascots (jellyfish, astronaut, turtle, penguin), the Local Storage data
-model and every feature of the original project are preserved.
+**Quiz Builder** is an interactive web-based quiz creation and assessment platform developed using React.js and Vite. It allows creators to create and manage quizzes while participants can join quizzes, answer questions and view their results.
 
-## Run locally
+## 🌐 Live Demo
+
+https://quiz-builder-1egh.vercel.app
+
+## 📌 Project Overview
+
+Quiz Builder provides a simple and user-friendly platform for conducting online quizzes. It includes separate workflows for Creators and Participants, making quiz management and participation easy and interactive.
+
+The application supports multiple question types, countdown timers, automatic evaluation and performance analysis.
+
+## ✨ Features
+
+### 🔐 1. User Authentication
+- User Signup and Login.
+- User information maintained using Local Storage.
+- Role selection after authentication.
+
+### 👩‍💻 2. Role-Based Access
+- Separate Creator and Participant workflows.
+- Different dashboards based on the selected role.
+
+### 📝 3. Quiz Creation and Management
+- Create and manage quizzes.
+- Add multiple questions.
+- Support different question types:
+  - Multiple Choice Questions (MCQ)
+  - True/False
+  - Text-Based Questions
+  - Image-Based Questions
+- Add correct answers and explanations.
+- Edit and manage questions.
+
+### 🎮 4. Quiz Participation
+- Join quizzes using a unique quiz code.
+- View questions and answer options.
+- Navigate between questions.
+- Countdown timer.
+- Automatic submission when the timer expires.
+
+### 📊 5. Results and Performance Analysis
+- Automatic answer evaluation.
+- Calculate scores and percentages.
+- Display correct and incorrect answers.
+- Review submitted answers.
+- View correct answers and explanations.
+
+### 💾 6. Data Management
+- Browser Local Storage for maintaining application data.
+- Stores user information, quiz details, questions, attempts and results.
+
+## 🛠️ Technology Stack
+
+| Technology | Purpose |
+|---|---|
+| React.js | Building user interfaces |
+| Vite | Development and build tool |
+| JavaScript | Application functionality |
+| HTML5 | Application structure |
+| CSS3 | Styling and responsive layouts |
+| Local Storage | Client-side data storage |
+| Git | Version control |
+| GitHub | Source code management |
+| Vercel | Application deployment |
+| VS Code | Development environment |
+
+## 🏗️ Application Architecture
+
+The application consists of three logical layers:
+
+**1. User Interface Layer**
+- Signup and Login
+- Role Selection
+- Admin Dashboard
+- Participant Dashboard
+
+**2. Application Logic Layer**
+- Authentication Management
+- Quiz Creation and Management
+- Question Handling
+- Quiz Participation
+- Timer and Submission
+- Answer Evaluation
+- Results Generation
+
+**3. Data Storage Layer**
+- User Information
+- Quiz Details
+- Questions and Answers
+- Quiz Attempts
+- Results
+
+**Storage:** Browser Local Storage.
+
+## 🔄 Application Workflow
+
+### Creator Workflow
+
+1. Register or Login.
+2. Select Creator role.
+3. Access the Admin Dashboard.
+4. Create a new quiz.
+5. Add questions, answers and explanations.
+6. Save and share the quiz code.
+7. View participant results.
+
+### Participant Workflow
+
+1. Register or Login.
+2. Select Participant role.
+3. Access the Participant Dashboard.
+4. Enter the quiz code.
+5. Attempt the quiz within the given time.
+6. Submit answers.
+7. View results and review explanations.
+
+## 💻 Installation and Setup
+
+Follow these steps to run the project locally.
+
+### Prerequisites
+
+Install the following:
+- Node.js
+- NPM
+- Visual Studio Code
+- Git
+
+### Step 1: Clone the Repository
+
+```bash
+git clone https://github.com/Sochana90209/Quiz-Builder.git
+```
+
+### Step 2: Navigate to the Project Folder
+
+```bash
+cd Quiz-Builder
+```
+
+### Step 3: Install Dependencies
 
 ```bash
 npm install
+```
+
+### Step 4: Start the Development Server
+
+```bash
 npm run dev
 ```
 
-Open the printed local URL (usually http://localhost:5173).
+### Step 5: Open in Browser
 
-## Production build
+Open the local URL displayed in your terminal. Usually:
 
-```bash
-npm run build
-npm run preview   # serves the dist/ build locally
+```text
+http://localhost:5173/
 ```
 
-## Demo data
+## 📂 Project Modules
 
-Open `/test-seed` once to create the demo Creator account
-(`creator@example.com` / `password`) and a demo quiz, then log in with it.
-You can also simply sign up as a **Creator** — that is the Admin role of this
-project, chosen at signup exactly like the original.
+The application is organized into the following main modules:
 
-## Routes
+- **Authentication:** Signup and Login functionality.
+- **Admin:** Quiz creation and management.
+- **User:** Quiz participation and results.
+- **Shared:** Common components and reusable functionality.
 
-| Route | Page (original) |
-| --- | --- |
-| `/` | Redirects to `/signup` (original root redirect) |
-| `/login` | `Authentication/login.html` |
-| `/signup` | `Authentication/signup.html` |
-| `/role` | `Authentication/role.html` |
-| `/admin/dashboard` | `Admin/dashboard.html` |
-| `/admin/create` | `Admin/create.html` (`?quiz=<id>` opens Edit mode) |
-| `/admin/quizzes` | `Admin/quizzes.html` |
-| `/admin/results` | `Admin/creator-results.html` (`?quiz=<id>` filters) |
-| `/admin/profile` | `Admin/profile.html` |
-| `/user/join` | `User/join.html` |
-| `/user/play` | `User/play.html` (`?quiz=<id>` = Creator Preview) |
-| `/user/result` | `User/result.html` (`?attempt=<id>`) |
-| `/test-seed` | `test-seed.html` |
+## 🔮 Future Enhancements
 
-## Project structure
+- Backend integration.
+- Database integration for centralized data storage.
+- Enhanced authentication and authorization.
+- Advanced performance analytics.
+- Improved accessibility and scalability.
+- Additional quiz customization options.
 
-```
-src/
-  main.jsx            entry point
-  App.jsx             routes + Admin (Creator) route guard
-  index.css           the original Shared/styles.css, unchanged
-  components/         Topbar, Sidebar, AdminLayout
-  pages/
-    Authentication/   Login, Signup, Role
-    Admin/            Dashboard, CreateQuiz, Quizzes, Results, Profile
-    User/             Join, Play, Result
-    TestSeed.jsx      demo data seeder
-    NotFound.jsx      404 page
-  services/
-    storage.js        the original window.QBStorage as an ES module
-  assets/             the four original mascot images
-```
+## 🎓 Learning Outcomes
 
-## Data compatibility
+Through this project, we gained practical experience in:
 
-`services/storage.js` keeps the exact same Local Storage keys
-(`qb.users`, `qb.session`, `qb.quizzes`, `qb.attempts`, `qb.activeAttempt`),
-record shapes, password hashing, quiz codes and scoring rules as the original
-`Shared/storage.js`. Data saved by the original HTML version is read and
-written without any migration. No stored field was renamed.
+- React component-based development.
+- JavaScript programming.
+- State management and UI interactions.
+- CSS styling and responsive layouts.
+- Browser Local Storage.
+- Git and GitHub collaboration.
+- Application deployment using Vercel.
 
-## Deployment on Vercel (GitHub)
+## 👥 Team Members
 
-1. Push this folder to a GitHub repository (the included `.gitignore` excludes
-   `node_modules` and `dist`).
-2. In Vercel: **Add New… → Project** and import the repository.
-3. Vercel auto-detects Vite. Confirm:
-   - Framework preset: **Vite**
-   - Build command: `npm run build`
-   - Output directory: `dist`
-4. Click **Deploy**. `vercel.json` (included) rewrites all paths to
-   `index.html`, so refreshing on any route (e.g. `/admin/quizzes`) works.
+| S. No. | Name |
+|---|---|
+| 1 | Sochana |
+| 2 | Deepika |
+| 3 | Rushitha |
 
-## Important prototype limitation
+**Subject:** Frontend Development Frameworks
 
-Authentication and all data live in browser Local Storage. Accounts, quizzes
-and attempts are per-browser/per-origin, and this is **not** secure
-authentication — it is suitable only for a university demonstration.
-Cross-device sharing would require a backend, which is intentionally not
-included.
-"# Quiz_Builder" 
+## 🙏 Acknowledgement
+
+We sincerely thank our faculty and institution for their guidance and support throughout the development of this project.
+
+---
+
+**Quiz Builder – Create. Play. Analyze.** 🎯
+
+*Making online quizzes simple, interactive and effective.*
